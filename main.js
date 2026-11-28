@@ -135,7 +135,7 @@ const zodiac_signs = ['Capricorn', 'Taurus', 'Gemini', 'Cancer',
       end_month: 3,
       end_day: 20,
       zodiac_catbreed: 'Turkish Angora',
-      zodiac_sound:'auido/pisces.mp3',
+      zodiac_sound:'audio/pisces.mp3',
       zodiac_image: 'Images/pisces.jpg',
       zodiac_text_description:'Dreamy, intuitive, empathetic soft souls who offer quiet emotional comfort.',
     }      
