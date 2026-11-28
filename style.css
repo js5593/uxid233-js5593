@@ -73,3 +73,8 @@ button {
 p{
     max-width: 30ch;
 }
+
+#help {
+max-width: 60ch;
+margin-inline: auto;
+}
