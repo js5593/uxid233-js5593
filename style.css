@@ -74,7 +74,10 @@ p{
     max-width: 30ch;
 }
 
-#help {
-max-width: 60ch;
-margin-inline: auto;
+#my-help{
+    background-color: var(--color-background);
+    color: var(--color-foreground);
+    padding: 1rem;
+    border-radius: 20px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
 }

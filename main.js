@@ -141,12 +141,7 @@ const zodiac_signs = ['Capricorn', 'Taurus', 'Gemini', 'Cancer',
     }      
   ];
 
-  function show_zodiac_image(zodiac_name){}
 
-  function play_zodiac_sound(zodiac_name){}
-
-  function zodiac_text_description(zodiac_name){}
-  
 
 function get_zodiac_sign(month, day){
     for (const zodiac_profile of zodiac_profiles){
