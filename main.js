@@ -226,14 +226,6 @@ function get_sound(month_get, date_get){
 
 /*AI was used to help combine image display for both buttons and get audio to connect to the show results*/
 let current_audio = null;
-
-function stop_all_sounds() {
-  if (current_audio) {
-    current_audio.pause();
-    current_audio.currentTime = 0;
-  }
-}
-
 const output = document.querySelector('#output');
 const button = document.querySelector('#submit');
 const date_input = document.querySelector('#birthday');
@@ -285,14 +277,6 @@ for (const zodiac_sign of zodiac_signs){
   zodiac_profiles.zodiac_sound = audio;
 }
 
-
-// function stop_all_sounds(){
-//   for (const audio of all_sounds)
-//   {
-//     audio.pause();
-//     audio.currentTime = 0;
-//   }
-// }; 
 
 function stop_all_sounds() {
   if (current_audio) {
