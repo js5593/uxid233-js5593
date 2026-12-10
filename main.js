@@ -90,7 +90,7 @@ const zodiac_signs = ['Capricorn', 'Taurus', 'Gemini', 'Cancer',
       start_day: 23,
       end_month: 11,
       end_day: 21,
-      zodiac_catbreed: 'Egypitian Mau',
+      zodiac_catbreed: 'Egyptian Mau',
       zodiac_sound: 'audio/scorpio.mp3',
       zodiac_image: 'Images/scorpio.jpg',
       zodiac_text_description:'Mysterious, intense, magnetic, and fiercely loyal homebodies with a secret side.',
@@ -144,6 +144,10 @@ const zodiac_signs = ['Capricorn', 'Taurus', 'Gemini', 'Cancer',
 
 
 function get_zodiac_sign(month, day){
+    const days_in_month = [31, 29, 31, 30, 31, 30, 31, 31, 30, 31, 30, 31];
+  if (month < 1 || month > 12) return null;
+  if (day < 1 || day > days_in_month[month - 1]) return null;
+
     for (const zodiac_profile of zodiac_profiles){
       if (month===zodiac_profile.start_month && day>= zodiac_profile.start_day || month===zodiac_profile.end_month && day<=zodiac_profile.end_day){
         return zodiac_profile.zodiac_name;
@@ -271,12 +275,6 @@ function show_result(profile) {
   play_zodiac_sound(profile.zodiac_sound);
 }
 
-const all_sounds = [];
-for (const zodiac_sign of zodiac_signs){ 
-  const audio = new Audio(zodiac_profiles.zodiac_sound)
-  zodiac_profiles.zodiac_sound = audio;
-}
-
 
 function stop_all_sounds() {
   if (current_audio) {
@@ -290,7 +288,3 @@ function play_zodiac_sound(sound_path) {
   current_audio = new Audio(sound_path);
   current_audio.play();
 }
-
-console.log(zodiac_signs);
- console.log(get_zodiac_sign(11, 21));
- console.log(get_zodiac_sign(3,44));
